@@ -1,0 +1,12 @@
+pyopencl
+numpy
+pycryptodome
+coincurve
+base58
+bech32
+tqdm
+psutil
+gpustat
+pycuda
+cupy-cuda11x
+cpuinfo
